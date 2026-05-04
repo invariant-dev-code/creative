@@ -1,0 +1,33 @@
+@use "../utils/variables";
+// Header
+#header {
+  #nav {
+    background-color: variables.$primary-color;
+    z-index: 3;
+  }
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(92, 77, 66, 0.8) 0%,
+      rgba(92, 77, 66, 0.8) 100%
+    ),
+    url("../images/bg-masthead.jpg");
+  height: 100vh;
+
+  .header-content {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    hr {
+      border: 2px solid;
+      color: variables.$primary-color;
+      width: 100px;
+    }
+    a {
+      background-color: variables.$primary-color;
+      &:hover {
+        filter: contrast(1.5);
+      }
+    }
+  }
+}
